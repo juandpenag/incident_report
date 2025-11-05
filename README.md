@@ -1,5 +1,4 @@
-# incident_report
-
+# Incident Report
 Incident date: October 17, 2025.
 Report date: November 4, 2025.
 
